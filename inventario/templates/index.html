@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventario del Salón</title>
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+  <h1>Inventario del Salón de Cómputo</h1>
+
+  <form id="formulario" enctype="multipart/form-data">
+    <input type="file" name="imagen" accept="image/png" required>
+    <button type="button" id="procesarBtn">Procesar Imagen</button>
+  </form>
+
+  <div id="resultado">
+    <h2>Resultado</h2>
+    <img id="imagenProcesada" src="" alt="Imagen procesada" style="max-width: 80%;">
+    <pre id="conteo"></pre>
+  </div>
+
+  <script src="../static/script.js"></script>
+</body>
+</html>

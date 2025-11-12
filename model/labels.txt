@@ -1,0 +1,7 @@
+cpu
+mesa
+mouse
+nada
+pantalla
+silla
+teclado
